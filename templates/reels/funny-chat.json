@@ -1,0 +1,24 @@
+{
+  "about": "Funny chat conversation with a punchline",
+  "style": "playful",
+  "music": "funny",
+  "cover": 6.0,
+  "end": {"line1": "Send this to", "line2": "that one friend"},
+  "scenes": [
+    {"type": "text", "text": "Every client *ever*", "emoji": "😅"},
+    {
+      "type": "chat",
+      "name": "Client",
+      "messages": [
+        {"text": "Small change only 🙏"},
+        {"me": true, "text": "Sure!"},
+        {"text": "Make the logo bigger"},
+        {"text": "And smaller"},
+        {"me": true, "text": "...both?"},
+        {"text": "Yes. By today."}
+      ],
+      "sticker": "💀",
+      "sfx": [{"name": "sad", "at": 7.2}]
+    }
+  ]
+}

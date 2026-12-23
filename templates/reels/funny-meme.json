@@ -1,0 +1,22 @@
+{
+  "about": "Meme: joke on top, reaction clip below, zoom on the punchline",
+  "style": "playful",
+  "music": "funny",
+  "cover": 2.6,
+  "end": false,
+  "scenes": [
+    {"type": "meme", "text": "Me: just one episode, then I sleep", "src": "reaction.mp4", "dur": 1.8, "bg": "white"},
+    {
+      "type": "meme",
+      "text": "The clock: 4:37 AM",
+      "src": "reaction.mp4",
+      "dur": 2.8,
+      "zoomAt": 0.5,
+      "shake": true,
+      "sfx": [{"name": "sad", "at": 0.9}],
+      "bg": "white",
+      "from": 1.7,
+      "in": "cut"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "about": "Product showcase: reveal, features, price, offer",
+  "style": "clean",
+  "music": "tech",
+  "cover": 3.6,
+  "end": {"line1": "Order yours", "line2": "today"},
+  "scenes": [
+    {"type": "text", "text": "Meet your new *favourite*", "sfx": [{"name": "riser", "at": 0.6}]},
+    {
+      "type": "product",
+      "src": "product.jpg",
+      "cut": "plain",
+      "name": "Fresh Daily Wash",
+      "badge": "NEW",
+      "features": ["Gentle", "No perfume", "200 ml", "Vegan"]
+    },
+    {"type": "stat", "value": 24, "suffix": "h", "label": "of a *fresh* feeling"},
+    {
+      "type": "product",
+      "src": "product.jpg",
+      "cut": "plain",
+      "bg": "primary",
+      "name": "Launch offer",
+      "price": "₹299",
+      "oldPrice": "₹399"
+    }
+  ]
+}

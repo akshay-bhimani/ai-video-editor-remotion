@@ -1,0 +1,13 @@
+{
+  "about": "Question, countdown, answer: made for comments",
+  "style": "playful",
+  "music": "funny",
+  "progress": true,
+  "cover": 3,
+  "end": {"line1": "Did you get it?", "line2": "Tell us"},
+  "scenes": [
+    {"type": "text", "text": "Only *smart* people get this", "emoji": "🧠"},
+    {"type": "quiz", "question": "How many teeth does an adult have?", "options": ["28", "32", "36"], "answer": 1},
+    {"type": "text", "text": "32, *wisdom teeth* included", "sticker": "🦷"}
+  ]
+}

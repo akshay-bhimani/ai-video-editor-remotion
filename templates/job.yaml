@@ -1,0 +1,24 @@
+# Copy this file into a reel folder (Raw/<client>/<reel-name>/job.yaml). Every line is optional.
+
+hook: "3 signs you need a root canal"   # big title for the first 3 seconds - the scroll-stopper
+points:                                  # on-screen text beats (used in b-roll / promo reels)
+  - "Pain when chewing"
+  - "Sensitivity that lingers"
+  - "Swollen gums"
+cta: "Book Free Consultation"            # end-card button (default: brand cta)
+
+duration: 15          # target seconds for b-roll reels (default: reference length, else 15)
+mode: auto            # auto | talking | broll
+music: auto           # auto | none | file name (looked up in this folder, Brands/<client>/music, Music/)
+music_volume: 0.22
+grade: punchy         # natural | punchy | warm | cool | off
+style: auto           # auto | crop | blur  (how landscape footage fits 9:16)
+captions: true
+caption_case: upper   # upper | normal
+language: ""          # en, hi, gu ... ("" = brand setting / auto-detect)
+shot_length: 1.5      # seconds per b-roll shot (default: from reference, else 1.6; snapped to the music beat)
+cutaways: true        # talking reels: show b-roll clips over the speech
+zoom_cuts: true       # talking reels: punch-in zoom on every other jump cut
+broll_audio: 0        # 0..1 keep b-roll's own sound
+end_card: true
+max_gap: 0.45         # talking reels: pauses longer than this are cut

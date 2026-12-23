@@ -1,0 +1,25 @@
+{
+  "about": "Tips or how-to: hook, 3 numbered tips, recap",
+  "style": "clean",
+  "music": "upbeat",
+  "progress": true,
+  "cover": 1.2,
+  "end": {"line1": "Save this", "line2": "for later"},
+  "scenes": [
+    {"type": "text", "text": "3 mistakes you make when *brushing*", "emoji": "🪥"},
+    {
+      "type": "tip",
+      "number": 1,
+      "title": "Brushing too *hard*",
+      "text": "Hard pressure wears the gums. Hold the brush like a pencil."
+    },
+    {"type": "tip", "number": 2, "title": "Stopping too *soon*", "text": "Two minutes, twice a day."},
+    {"type": "tip", "number": 3, "title": "Keeping an *old brush*", "text": "Change it about every three months."},
+    {
+      "type": "list",
+      "title": "Quick *recap*",
+      "icon": "check",
+      "items": ["Soft pressure", "Two full minutes", "New brush every 3 months"]
+    }
+  ]
+}

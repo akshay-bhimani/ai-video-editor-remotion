@@ -1,0 +1,20 @@
+# Brand settings. Copy this folder to Brands/<client>/, replace logo.png and edit the values.
+name: "Demo Clinic"
+tagline: ""                # short line on the end card
+cta: "Call Now"            # button text on the end card (Book Now, Visit Today, DM Us ...)
+phone: ""
+website: ""
+address: ""
+hashtags: ""               # e.g. "#dentist #ahmedabad #smile"
+colors:
+  primary: "#0096A0"
+  secondary: "#FF7B28"
+  accent: "#FF7927"       # caption highlight colour
+font: "Segoe UI Black"     # for reel.py: installed font name, or .ttf files in Brands/<client>/fonts
+language: ""               # "" = auto-detect, or en / hi / gu / mr ...
+grade: natural             # natural | punchy | warm | cool | off
+logo_position: top-right   # top-right | top-left | none
+remotion:                  # for testimonial.py and Remotion reels
+  font: "Plus Jakarta Sans"
+  accent_font: "Instrument Serif"
+  dark: "#0B3B4A"          # deep colour for dark scenes and text

@@ -1,0 +1,15 @@
+{
+  "about": "Someone explains on camera: captions plus graphics",
+  "style": "clean",
+  "music": "calm",
+  "language": "en",
+  "highlight": ["demo", "behind", "60%"],
+  "cover": 1.5,
+  "end": {"line1": "Questions?", "line2": "Ask us"},
+  "scenes": [
+    {"type": "clip", "src": "speaker.mp4", "dur": 3.5, "captions": true, "text": "Watch *this*", "from": 1.4},
+    {"type": "clip", "src": "speaker.mp4", "dur": 2.5, "captions": true, "zoomAt": 0.8, "from": 4.95},
+    {"type": "clip", "src": "speaker.mp4", "dur": 3.3, "captions": true, "from": 11.55},
+    {"type": "stat", "value": 60, "suffix": "%", "label": "shown as a *graphic*"}
+  ]
+}

@@ -1,0 +1,47 @@
+# Rebuilt by setup.ps1
+.venv/
+.work/
+__pycache__/
+*.pyc
+tools/*
+!tools/.gitkeep
+Remotion/node_modules/
+Remotion/out/
+Remotion/public/reels/
+Remotion/public/brands/
+Remotion/src/generated/
+
+# Client material stays private: only the demo is shared
+Raw/*
+!Raw/.gitkeep
+!Raw/demo-clinic/
+Brands/*
+!Brands/demo-clinic/
+Export/*
+!Export/.gitkeep
+Reference/*
+!Reference/.gitkeep
+Music/*
+!Music/.gitkeep
+Remotion/src/projects/*
+!Remotion/src/projects/demo-clinic/
+
+# Files the builders make inside the demo
+Raw/demo-clinic/*/_b/
+Raw/demo-clinic/*/edit.mp4
+Raw/demo-clinic/*/person.webm
+Raw/demo-clinic/*/speech.wav
+Raw/demo-clinic/*/music.wav
+Raw/demo-clinic/*/sfx.wav
+Raw/demo-clinic/*/transcript.*
+Remotion/src/projects/demo-clinic/testimonial-demo.tsx
+Remotion/src/projects/demo-clinic/_testimonial-demo.json
+
+# Local / OS files
+.env
+*.log
+*.part
+Thumbs.db
+desktop.ini
+.DS_Store
+.claude/settings.local.json

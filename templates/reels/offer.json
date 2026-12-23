@@ -1,0 +1,12 @@
+{
+  "about": "Sale, launch or event announcement",
+  "style": "bold",
+  "music": "hype",
+  "cover": 2.6,
+  "end": {"line1": "Only until", "line2": "Sunday"},
+  "scenes": [
+    {"type": "beats", "items": ["BIG", "NEWS", "THIS", "WEEK"], "every": 2},
+    {"type": "stat", "value": 30, "suffix": "%", "label": "off *everything*", "sfx": "boom"},
+    {"type": "list", "title": "What you *get*", "icon": "check", "items": ["Free check-up", "No waiting", "Weekend slots"]}
+  ]
+}

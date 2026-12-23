@@ -1,0 +1,15 @@
+{
+  "about": "Myth against fact, wrong against right",
+  "style": "bold",
+  "music": "tech",
+  "end": {"line1": "Which one did", "line2": "you believe?"},
+  "scenes": [
+    {"type": "text", "text": "Stop believing *this*", "sub": "Myth or fact?"},
+    {
+      "type": "compare",
+      "left": {"title": "Myth", "items": ["Sugar-free means healthy", "No pain, no problem"]},
+      "right": {"title": "Fact", "items": ["Acid still harms teeth", "Problems often start silently"]}
+    },
+    {"type": "text", "text": "Check. *Then* trust."}
+  ]
+}

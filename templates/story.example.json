@@ -1,0 +1,19 @@
+{
+  "clip": "speaker.mp4",
+  "cover": 2.0,
+  "hookScenes": 1,
+  "tag": { "text": "Demo speaker (computer voice)", "from": 2, "to": 2 },
+  "end": { "line1": "Ready to make", "line2": "your own?", "note": "Demo with a drawn speaker. Not a real patient or result." },
+  "scenes": [
+    { "bg": "wall", "clips": [{ "in": 1.4, "out": 4.9, "words": [["This", 1.4], ["is", 1.74], ["a", 1.9], ["*demo,*", 2.02], ["not", 2.86], ["a", 3.08], ["real", 3.24], ["patient.", 3.44]] }],
+      "graphics": [{ "type": "lines", "lines": [{ "text": "DEMO" }, { "text": "REEL", "at": 3 }] }] },
+    { "bg": "primary", "clips": [{ "in": 4.95, "out": 7.4, "words": [["My", 4.98], ["words", 5.2], ["appear", 5.52], ["*behind*", 5.8], ["me.", 6.32]] }],
+      "graphics": [{ "type": "lines", "lines": [{ "text": "WORDS", "at": 1 }, { "text": "BEHIND", "at": 3 }] }] },
+    { "bg": "wall", "clips": [{ "in": 7.6, "out": 11.5, "words": [["You", 7.64], ["can", 7.8], ["show", 8.0], ["*numbers,*", 8.24], ["one,", 9.22], ["two,", 10.06], ["three.", 10.82]] }],
+      "graphics": [{ "type": "numbers", "items": ["1", "2", "3"], "at": [4, 5, 6] }] },
+    { "bg": "dark", "lift": true, "clips": [{ "in": 11.55, "out": 14.85, "words": [["And", 11.56], ["a", 12.4], ["result,", 12.52], ["like", 13.48], ["*60%.*", 13.76]] }],
+      "graphics": [{ "type": "gauge", "percent": 60, "at": 4 }] },
+    { "bg": "cream", "clips": [{ "in": 14.9, "out": 17.0, "words": [["Thank", 14.92], ["you.", 16.06]] }],
+      "graphics": [{ "type": "quote" }] }
+  ]
+}

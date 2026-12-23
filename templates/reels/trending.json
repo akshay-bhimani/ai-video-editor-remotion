@@ -1,0 +1,16 @@
+{
+  "about": "Fast cuts on the beat: words, photos and clips",
+  "style": "bold",
+  "music": "hype",
+  "cover": 0.3,
+  "end": {"line1": "Follow for", "line2": "more"},
+  "scenes": [
+    {
+      "type": "beats",
+      "items": ["WAIT", "FOR", "IT", {"src": "before.jpg"}, {"src": "after.jpg"}, {"src": "after.jpg", "text": "WOW"}],
+      "every": 2
+    },
+    {"type": "text", "text": "From *this* to *that*", "sfx": "tada"},
+    {"type": "beats", "items": ["SAVE", "SHARE", "FOLLOW"], "every": 2}
+  ]
+}

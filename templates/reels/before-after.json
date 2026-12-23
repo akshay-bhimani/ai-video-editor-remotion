@@ -1,0 +1,18 @@
+{
+  "about": "Before and after with a sliding reveal",
+  "style": "clean",
+  "music": "cinematic",
+  "cover": 2.2,
+  "end": {"line1": "Want this", "line2": "result?"},
+  "scenes": [
+    {"type": "text", "text": "Watch this *change*", "back": "before.jpg"},
+    {
+      "type": "compare",
+      "left": {"src": "before.jpg", "title": "Before"},
+      "right": {"src": "after.jpg", "title": "After"},
+      "dur": 5,
+      "sfx": [{"name": "ding", "at": 2.4}]
+    },
+    {"type": "list", "title": "What we *did*", "icon": "check", "items": ["Deep clean", "New finish", "Done in 1 day"]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "reel-studio",
+  "private": true,
+  "description": "Shared Remotion workspace for motion-graphics reels. Brands come from ../Brands, media from ../Raw, output goes to ../Export.",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "studio": "node scripts/sync.mjs && node node_modules/@remotion/cli/remotion-cli.js studio src/index.ts",
+    "make": "node scripts/make.mjs",
+    "list": "node scripts/sync.mjs && node node_modules/@remotion/cli/remotion-cli.js compositions src/index.ts",
+    "typecheck": "node scripts/sync.mjs && node node_modules/typescript/bin/tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/captions": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/media-utils": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "@types/react": "19.3.4",
+    "@types/three": "0.187.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.171.0",
+    "typescript": "7.1.2",
+    "yaml": "2.9.1"
+  }
+}

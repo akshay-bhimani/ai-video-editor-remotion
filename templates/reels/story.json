@@ -1,0 +1,12 @@
+{
+  "about": "Emotional or motivational story, quote",
+  "style": "premium",
+  "music": "cinematic",
+  "cover": 1.5,
+  "end": {"line1": "Start", "line2": "today"},
+  "scenes": [
+    {"type": "text", "text": "Nobody saw the *first* year.", "dur": 3.2},
+    {"type": "text", "text": "No clients.\nNo sleep.\n*No plan B.*", "dur": 4},
+    {"type": "quote", "text": "Small steps still move you *forward.*", "dur": 4}
+  ]
+}
